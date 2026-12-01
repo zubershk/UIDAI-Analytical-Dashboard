@@ -1,5 +1,3 @@
-Built by [Zuber Shaikh](https://www.zubershaikh.dev). Read the [full case study](https://www.zubershaikh.dev/projects/uidai-analytics/) for the decisions and trade-offs.
-
 # UIDAI Aadhaar Update Decay Analysis  
 **UIDAI Data Hackathon 2026**
 
@@ -40,7 +38,7 @@ Our statistical analysis of Aadhaar update patterns across India reveals:
 
 - **26 states** exhibit statistically significant declining update trends (Mann-Kendall test, p<0.05)
 - **7 states** show large effect size decay (Cohen's d > 0.8), requiring immediate intervention
-- **Puducherry** shows the strongest decay signal (avg intensity: 2168 ΓåÆ 486, -77.6% decline)
+- **Puducherry** shows the strongest decay signal (avg intensity: 2168 ╬ô├Ñ├å 486, -77.6% decline)
 - **Northeast region** demonstrates most consistent update engagement (lowest volatility)
 - **Early detection** enables **3-6 month advance warning** before critical thresholds
 
@@ -57,7 +55,7 @@ Our statistical analysis of Aadhaar update patterns across India reveals:
 
 ### Correlation Analysis
 ![Correlation Heatmap](data/correlation_heatmap.png)
-*9├ù9 correlation matrix showing relationships between all metrics*
+*9Γö£├╣9 correlation matrix showing relationships between all metrics*
 
 ### State-wise Analysis
 ![India State Visualization](data/india_state_visualization.png)
@@ -97,45 +95,45 @@ The application will automatically perform initial setup and open at `http://loc
 
 ```
 UIDAI-Analytical-Dashboard/
-Γö£ΓöÇΓöÇ app.py                    # Streamlit dashboard (main entry)
-Γö£ΓöÇΓöÇ requirements.txt          # Python dependencies (pinned versions)
-Γö£ΓöÇΓöÇ README.md                 # This file
-Γö£ΓöÇΓöÇ METHODOLOGY.md            # Technical documentation
-Γö£ΓöÇΓöÇ .gitignore                # Git exclusions
-Γöé
-Γö£ΓöÇΓöÇ data/
-Γöé   Γö£ΓöÇΓöÇ feature_engineered_monthly.csv    # Main dataset
-Γöé   Γö£ΓöÇΓöÇ state_priority_classification_final.csv
-Γöé   Γö£ΓöÇΓöÇ statistical_summary.csv
-Γöé   Γö£ΓöÇΓöÇ regional_summary.csv
-Γöé   Γö£ΓöÇΓöÇ state_forecasts_3month.csv
-Γöé   Γö£ΓöÇΓöÇ state_benchmarking.csv
-Γöé   Γö£ΓöÇΓöÇ effect_size_analysis.csv
-Γöé   Γö£ΓöÇΓöÇ correlation_heatmap.png
-Γöé   Γö£ΓöÇΓöÇ confidence_intervals.png
-Γöé   Γö£ΓöÇΓöÇ forecasts_visualization.png
-Γöé   Γö£ΓöÇΓöÇ india_state_visualization.png
-Γöé   Γö£ΓöÇΓöÇ regional_comparison.png
-Γöé   ΓööΓöÇΓöÇ india_interactive_map.html
-Γöé
-Γö£ΓöÇΓöÇ notebooks/
-Γöé   Γö£ΓöÇΓöÇ 01_data_ingestion_and_schema_check.ipynb
-Γöé   Γö£ΓöÇΓöÇ 02_data_cleaning_and_alignment.ipynb
-Γöé   Γö£ΓöÇΓöÇ 03_feature_engineering.ipynb
-Γöé   Γö£ΓöÇΓöÇ 04_analysis_and_visuals.ipynb
-Γöé   Γö£ΓöÇΓöÇ 05_anomaly_detection_optional.ipynb
-Γöé   Γö£ΓöÇΓöÇ 06_statistical_analysis.ipynb
-Γöé   Γö£ΓöÇΓöÇ 07_geospatial_viz.ipynb
-Γöé   ΓööΓöÇΓöÇ 08_forecasting.ipynb
-Γöé
-ΓööΓöÇΓöÇ src/
-    Γö£ΓöÇΓöÇ __init__.py           # Module exports
-    Γö£ΓöÇΓöÇ config.py             # Configuration settings
-    Γö£ΓöÇΓöÇ ingestion.py          # Data loading
-    Γö£ΓöÇΓöÇ preprocessing.py      # Data transformation
-    Γö£ΓöÇΓöÇ metrics.py            # Statistical calculations
-    Γö£ΓöÇΓöÇ visualization.py      # Chart generation
-    ΓööΓöÇΓöÇ generate_all_forecasts.py  # ARIMA forecasting for all states
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç app.py                    # Streamlit dashboard (main entry)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç requirements.txt          # Python dependencies (pinned versions)
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç README.md                 # This file
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç METHODOLOGY.md            # Technical documentation
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç .gitignore                # Git exclusions
+╬ô├╢├⌐
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç data/
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç feature_engineered_monthly.csv    # Main dataset
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç state_priority_classification_final.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç statistical_summary.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç regional_summary.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç state_forecasts_3month.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç state_benchmarking.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç effect_size_analysis.csv
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç correlation_heatmap.png
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç confidence_intervals.png
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç forecasts_visualization.png
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç india_state_visualization.png
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç regional_comparison.png
+╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç india_interactive_map.html
+╬ô├╢├⌐
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç notebooks/
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 01_data_ingestion_and_schema_check.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 02_data_cleaning_and_alignment.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 03_feature_engineering.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 04_analysis_and_visuals.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 05_anomaly_detection_optional.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 06_statistical_analysis.ipynb
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç 07_geospatial_viz.ipynb
+╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç 08_forecasting.ipynb
+╬ô├╢├⌐
+╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç src/
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç __init__.py           # Module exports
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç config.py             # Configuration settings
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç ingestion.py          # Data loading
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç preprocessing.py      # Data transformation
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç metrics.py            # Statistical calculations
+    ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç visualization.py      # Chart generation
+    ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç generate_all_forecasts.py  # ARIMA forecasting for all states
 ```
 
 ---
@@ -154,18 +152,18 @@ Aadhaar enrolment and update services are critical national infrastructure. Howe
 
 This project addresses the challenge by:
 
-Γ£à **Identifying Patterns**: Detected declining update trends across 26 states using Mann-Kendall statistical tests  
-Γ£à **Finding Anomalies**: Identified 7 states with large effect size decay requiring immediate intervention  
-Γ£à **Predictive Analytics**: Built ARIMA forecasting models providing 3-month advance warnings  
-Γ£à **Decision Support**: Created priority ranking system and interactive dashboard for administrators  
-Γ£à **System Improvements**: Proposed regional intervention strategies based on geographic clustering
+╬ô┬ú├á **Identifying Patterns**: Detected declining update trends across 26 states using Mann-Kendall statistical tests  
+╬ô┬ú├á **Finding Anomalies**: Identified 7 states with large effect size decay requiring immediate intervention  
+╬ô┬ú├á **Predictive Analytics**: Built ARIMA forecasting models providing 3-month advance warnings  
+╬ô┬ú├á **Decision Support**: Created priority ranking system and interactive dashboard for administrators  
+╬ô┬ú├á **System Improvements**: Proposed regional intervention strategies based on geographic clustering
 
 ### Key Questions Answered
 
-- Which states show **persistent low update activity**? ΓåÆ **36 states analyzed, 28 decaying**
-- Where is update engagement **declining over time**? ΓåÆ **26 states show significant decline (p<0.05)**
-- Which regions should be **prioritized for intervention**? ΓåÆ **Top 10 ranked by risk score**
-- How can this be detected **early**? ΓåÆ **3-6 month advance warning via forecasting**
+- Which states show **persistent low update activity**? ╬ô├Ñ├å **36 states analyzed, 28 decaying**
+- Where is update engagement **declining over time**? ╬ô├Ñ├å **26 states show significant decline (p<0.05)**
+- Which regions should be **prioritized for intervention**? ╬ô├Ñ├å **Top 10 ranked by risk score**
+- How can this be detected **early**? ╬ô├Ñ├å **3-6 month advance warning via forecasting**
 
 ---
 
@@ -191,11 +189,11 @@ This project addresses the challenge by:
    - Geographic distribution
 
 **Data Characteristics**:
-- Γ£à Fully anonymized and aggregated at state/district level
-- Γ£à Non-identifiable (no PII)
-- Γ£à Monthly time series (12 months coverage)
-- Γ£à Supports univariate, bivariate, and trivariate analyses
-- Γ£à Multi-dimensional (age groups, update types, geography)
+- ╬ô┬ú├á Fully anonymized and aggregated at state/district level
+- ╬ô┬ú├á Non-identifiable (no PII)
+- ╬ô┬ú├á Monthly time series (12 months coverage)
+- ╬ô┬ú├á Supports univariate, bivariate, and trivariate analyses
+- ╬ô┬ú├á Multi-dimensional (age groups, update types, geography)
 
 **Columns Used in Analysis**:
 - `state`, `year_month` (temporal)
@@ -246,7 +244,7 @@ This project addresses the challenge by:
 - **Mann-Kendall Trend Test**: Non-parametric trend detection (p-values reported)
 - **Effect Size Analysis**: Cohen's d for decay magnitude quantification
 - **Confidence Intervals**: 95% CI for all state estimates
-- **Correlation Analysis**: 9├ù9 metric relationship heatmap
+- **Correlation Analysis**: 9Γö£├╣9 metric relationship heatmap
 
 ### Results
 - **72%** of states show significant trends (p < 0.10)
@@ -296,10 +294,10 @@ This regenerates `data/state_forecasts_3month.csv` and `data/forecasts_visualiza
 All datasets are **official UIDAI data** provided for the Data Hackathon 2026.
 
 ### Privacy & Compliance
-- Γ£à **Fully Anonymized**: No personally identifiable information (PII)
-- Γ£à **Aggregated Data**: State/district level only, no individual records
-- Γ£à **Non-Traceable**: All data points are statistical summaries
-- Γ£à **Ethical Use**: Strictly for analytical and administrative purposes
+- ╬ô┬ú├á **Fully Anonymized**: No personally identifiable information (PII)
+- ╬ô┬ú├á **Aggregated Data**: State/district level only, no individual records
+- ╬ô┬ú├á **Non-Traceable**: All data points are statistical summaries
+- ╬ô┬ú├á **Ethical Use**: Strictly for analytical and administrative purposes
 
 ### Data Processing
 1. **Raw Data**: Loaded from UIDAI-provided CSV files
@@ -351,12 +349,12 @@ SOFTWARE.
 
 ## Achievements
 
-Γ£à **Live Production Dashboard**: Deployed on Streamlit Cloud  
-Γ£à **Statistical Rigor**: Hypothesis testing with p-values  
-Γ£à **Predictive Power**: 3-month ARIMA forecasts  
-Γ£à **Geographic Context**: India-specific regional analysis  
-Γ£à **Publication-Quality**: Academic-grade methodology  
-Γ£à **Impact-Driven**: Quantified benefits (26 states identified, 3-6 month early warning)
+╬ô┬ú├á **Live Production Dashboard**: Deployed on Streamlit Cloud  
+╬ô┬ú├á **Statistical Rigor**: Hypothesis testing with p-values  
+╬ô┬ú├á **Predictive Power**: 3-month ARIMA forecasts  
+╬ô┬ú├á **Geographic Context**: India-specific regional analysis  
+╬ô┬ú├á **Publication-Quality**: Academic-grade methodology  
+╬ô┬ú├á **Impact-Driven**: Quantified benefits (26 states identified, 3-6 month early warning)
 
 ---
 
@@ -378,6 +376,6 @@ For questions or issues:
 
 **Made for UIDAI Data Hackathon 2026**
 
-[Live Dashboard](https://uidai-analytical-dash.streamlit.app/) ΓÇó [GitHub](https://github.com/zubershk/UIDAI-Analytical-Dashboard) ΓÇó [Methodology](METHODOLOGY.md)
+[Live Dashboard](https://uidai-analytical-dash.streamlit.app/) ╬ô├ç├│ [GitHub](https://github.com/zubershk/UIDAI-Analytical-Dashboard) ╬ô├ç├│ [Methodology](METHODOLOGY.md)
 
 </div>
